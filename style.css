@@ -1,0 +1,77 @@
+/* إعدادات الصفحة العامة */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0f172a; /* لون خلفية كحلي داكن مريح للعين */
+    font-family: 'Tajawal', sans-serif; /* الخط المستخدم */
+    overflow: hidden; /* منع ظهور أشرطة التمرير التقليدية */
+}
+
+/* خلفية متدرجة تعطي طابع احترافي */
+body {
+    background-image: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
+}
+
+/* حاوية الخريطة */
+#tree-container {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* تصميم العنوان العائم في الأعلى */
+.header {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.05); /* خلفية شفافة */
+    backdrop-filter: blur(10px); /* تأثير الزجاج الضبابي */
+    padding: 15px 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    pointer-events: none; /* يسمح بالنقر من خلاله */
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #38bdf8; /* لون سماوي للعنوان */
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.header p {
+    margin: 5px 0 0;
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* تصميم شريط التلميحات في الأسفل */
+.hint {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%); /* توسيط الشريط */
+    color: #94a3b8;
+    font-size: 13px;
+    background: rgba(15, 23, 42, 0.8);
+    padding: 10px 25px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    pointer-events: none;
+}
+
+.hint .icon {
+    font-size: 16px;
+}
+
+.hint .separator {
+    color: #475569;
+}
